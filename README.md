@@ -158,39 +158,6 @@ The Reinforcement Learning module continuously learns optimal hospital managemen
 - Predictive Analytics
 - KPI Monitoring
 
----
-
-# 📂 Project Structure
-
-```
-AI-Hospital-Digital-Twin
-│
-├── backend/
-│
-├── src/
-│   ├── components/
-│   ├── layouts/
-│   ├── routes/
-│   ├── hooks/
-│   └── lib/
-│
-├── public/
-│
-├── model/
-│
-├── datasets/
-│
-├── forecasting/
-│
-├── reinforcement_learning/
-│
-├── multi_agent/
-│
-└── digital_twin/
-```
-
----
-
 # 🔬 Future Enhancements
 
 - Explainable AI (XAI)
