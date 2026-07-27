@@ -1,0 +1,16 @@
+# Ignore the React frontend
+src/** linguist-vendored
+public/** linguist-vendored
+
+# Ignore TypeScript configuration
+*.ts linguist-vendored
+*.tsx linguist-vendored
+
+# Ignore CSS
+*.css linguist-vendored
+
+# Ignore frontend configs
+vite.config.ts linguist-vendored
+tsconfig.json linguist-vendored
+components.json linguist-vendored
+eslint.config.js linguist-vendored
