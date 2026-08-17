@@ -6,7 +6,7 @@
 ![React](https://img.shields.io/badge/Framework-React-61DAFB)
 ![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688)
 ![Python](https://img.shields.io/badge/AI-Python-yellow)
-![License](https://img.shields.io/badge/License-MIT-green)
+
 
 ---
 
